@@ -6,7 +6,7 @@ def cal_speed(distance,time):
 if __name__ == "__main__":
     try:
        #command line interface for jenkins
-        if len(sys.argv) == 2:
+        if len(sys.argv) == 3:
           distance = int(sys.argv[1])
           time = int(sys.argv[2])
         else:
